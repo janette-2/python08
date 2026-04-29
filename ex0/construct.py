@@ -27,7 +27,7 @@ def show_outside_matrix() -> None:
         print("MATRIX STATUS: You're still plugged in")
 
         print(f"\nCurrent Python: {sys.executable}")
-        print(f"Virtual Environment: None detected")
+        print("Virtual Environment: None detected")
 
         print("\nWARNING: You're in the global environment!")
         print("The machines can see everything you install.")
